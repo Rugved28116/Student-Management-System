@@ -1,0 +1,44 @@
+body{
+    /* font-family: Arial, sans-serif; */
+    /* background:#f2f2f2; */
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    background:#f05123;
+    color:white;
+    padding:8px 20px;
+    margin: 8px;
+    border-radius: 6px;
+}
+
+
+.container{
+    margin:20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    border:1px solid #ccc;
+    margin-bottom:20px;
+}
+
+
+
+button{
+    padding:8px 12px;
+    background:#f05123;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#f05123;
+}
